@@ -1,0 +1,139 @@
+{
+    "staff": {
+        "EMP001": {
+            "id": "EMP001",
+            "name": "Rahul Das",
+            "birth": "2001-05-15",
+            "gender": "Male",
+            "phone": "9000000003",
+            "email": "rahul.das@gmail.com",
+            "address": "New Town, Kolkata, West Bengal",
+            "department": "Information Technology",
+            "designation": "Software Developer",
+            "joined": "2026-11-25",
+            "employment": "Full-time",
+            "manager": "Amit Sen",
+            "status": "Active",
+            "salary": "40000",
+            "payment": "Bank Transfer - DEMO001",
+            "emergency": "9000000004",
+            "balance": "9"
+        },
+        "EMP002": {
+            "id": "EMP002",
+            "name": "Amit Sen",
+            "birth": "1988-08-21",
+            "gender": "Male",
+            "phone": "9000000005",
+            "email": "amit.sen@gmail.com",
+            "address": "Dum Dum, Kolkata, West Bengal",
+            "department": "Information Technology",
+            "designation": "IT Manager",
+            "joined": "2026-11-26",
+            "employment": "Full-time",
+            "manager": "Managing Director",
+            "status": "Active",
+            "salary": "75000",
+            "payment": "Bank Transfer - DEMO002",
+            "emergency": "9000000006",
+            "balance": 20
+        },
+        "EMP003": {
+            "id": "EMP003",
+            "name": "Akash Sarkar",
+            "birth": "2000-09-12",
+            "gender": "Male",
+            "phone": "8900354682",
+            "email": "akash@gmail.com",
+            "address": "Salt Lake, Kolkata, West Bengal",
+            "department": "Information Technology",
+            "designation": "Software Developer",
+            "joined": "2026-11-26",
+            "employment": "Full-time",
+            "manager": "Amit Sen",
+            "status": "Active",
+            "salary": "40000",
+            "payment": "Bank Transfer - DEMO001",
+            "emergency": "9234712450",
+            "balance": 7
+        }
+    },
+    "accounts": {
+        "Akhay": {
+            "password": "1234",
+            "role": "Admin",
+            "staff_id": null
+        },
+        "rahul": {
+            "password": "rahul123",
+            "role": "Employee",
+            "staff_id": "EMP001"
+        },
+        "amit": {
+            "password": "amit123",
+            "role": "Employee",
+            "staff_id": "EMP002"
+        },
+        "akash": {
+            "password": "akash123",
+            "role": "Employee",
+            "staff_id": "EMP003"
+        }
+    },
+    "roles": [
+        [
+            "Information Technology",
+            "Software Developer"
+        ],
+        [
+            "Information Technology",
+            "IT Manager"
+        ]
+    ],
+    "attendance": [
+        [
+            "EMP001",
+            "2026-11-25",
+            "Present"
+        ],
+        [
+            "EMP002",
+            "2026-11-26",
+            "Present"
+        ],
+        [
+            "EMP003",
+            "2026-11-26",
+            "Present"
+        ]
+    ],
+    "leave_requests": [
+        [
+            1,
+            "EMP001",
+            "2026-12-01",
+            "2026-12-03",
+            3,
+            "Family function",
+            "Approved"
+        ],
+        [
+            2,
+            "EMP002",
+            "2026-12-07",
+            "2026-12-10",
+            4,
+            "Personal commitments",
+            "Approved"
+        ],
+        [
+            3,
+            "EMP003",
+            "2026-11-26",
+            "2026-11-30",
+            5,
+            "Medical",
+            "Approved"
+        ]
+    ]
+}
